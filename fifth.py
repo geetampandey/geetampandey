@@ -1,6 +1,10 @@
- num1=50
- num2=20
-print(type(num1),type(num2))
-res=str(num1)+str(num2)
-print(res)
-print(tnum1=50(res))
+num1=20
+num2= 30
+
+num3=num1
+num1=num2
+num2=num3
+
+print(num1)
+print(num2)
+
